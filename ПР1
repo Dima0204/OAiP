@@ -1,0 +1,20 @@
+int main() {
+
+    int a1 = 10, a2 = 20, a3 = 30, a4 = 40, a5 = 50;
+    short s1 = 1, s2 = 2, s3 = 3, s4 = 4, s5 = 5;
+    long l1 = 1000, l2 = 2000, l3 = 3000, l4 = 4000, l5 = 5000;
+    float f1 = 1.1f, f2 = 2.2f, f3 = 3.3f, f4 = 4.4f, f5 = 5.5f;
+    double d1 = 1.11, d2 = 2.22, d3 = 3.33, d4 = 4.44, d5 = 5.55;
+    char c1 = 'A', c2 = 'B', c3 = 'C', c4 = 'D', c5 = 'E';
+    bool b1 = true, b2 = false, b3 = true, b4 = false, b5 = true;
+
+    cout << "a1 = " << a1 << " | тип: int | размер: " << sizeof(int) << " байт\n";
+    cout << "s1 = " << s1 << " | тип: short | размер: " << sizeof(short) << " байт\n";
+    cout << "l1 = " << l1 << " | тип: long | размер: " << sizeof(long) << " байт\n";
+    cout << "f1 = " << f1 << " | тип: float | размер: " << sizeof(float) << " байт\n";
+    cout << "d1 = " << d1 << " | тип: double | размер: " << sizeof(double) << " байт\n";
+    cout << "c1 = " << c1 << " | тип: char | размер: " << sizeof(char) << " байт\n";
+    cout << "b1 = " << b1 << " | тип: bool | размер: " << sizeof(bool) << " байт\n";
+
+    return 0;
+}
